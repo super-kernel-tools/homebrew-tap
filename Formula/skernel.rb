@@ -3,28 +3,28 @@
 class Skernel < Formula
   desc "Command-line project tool for SuperKernel applications"
   homepage "https://github.com/super-kernel-tools/skernel"
-  version "1.0.0-rc.27"
+  version "1.0.0-rc.28"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.27/skernel-macos-aarch64"
-      sha256 "a59b36ff05d5675e8b596a0e8188f2bb6575cc5c77e7e934c508dcb3f86a3c54"
+      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.28/skernel-macos-aarch64"
+      sha256 "cabbc433330fab1e7c86694b11a06b3e7ee66efecf3eddb660915afdcc4d250a"
     end
     on_intel do
-      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.27/skernel-macos-x86_64"
-      sha256 "41bd67daf04cce7e5b608c4721f9254105433c0d07b26aaf5d601aab16c3a9de"
+      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.28/skernel-macos-x86_64"
+      sha256 "33bc272e6d559962be39c5b31d61064877d10389864ec7d5f1057b9e8542b500"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.27/skernel-linux-aarch64"
-      sha256 "5cbd1ce0ef6fb936636d7a8744801afeea435ba05927e5f9b840ae4c87e2072f"
+      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.28/skernel-linux-aarch64"
+      sha256 "1836f6a0e272ff06e47d654681bddc14a50079df2b12c43dd750ea2fa8d2a225"
     end
     on_intel do
-      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.27/skernel-linux-x86_64"
-      sha256 "2fcee764f88b43eec7f8d87483199c951a7ad6601eb1f2216ad25f57a04d3509"
+      url "https://github.com/super-kernel-tools/skernel/releases/download/1.0.0-rc.28/skernel-linux-x86_64"
+      sha256 "b785aeed82f4e688539647616ca4e75ee411e074b309599e173d4d356dd8943d"
     end
   end
 
